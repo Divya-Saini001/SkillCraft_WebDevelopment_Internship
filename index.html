@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Cyber Tic Tac Toe</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="bg-animation"></div>
+
+<div class="container">
+
+    <h1 class="title">TIC TAC TOE</h1>
+
+    <div class="scoreboard">
+        <div class="score-card">
+            🟦 X
+            <span id="xScore">0</span>
+        </div>
+
+        <div class="score-card">
+            🤝 DRAW
+            <span id="drawScore">0</span>
+        </div>
+
+        <div class="score-card">
+            🟪 O
+            <span id="oScore">0</span>
+        </div>
+    </div>
+
+    <div class="mode-buttons">
+        <button onclick="setMode('player')">
+            👥 PvP
+        </button>
+
+        <button onclick="setMode('computer')">
+            🤖 AI
+        </button>
+    </div>
+
+    <h2 id="status">
+        ⚡ PLAYER X TURN
+    </h2>
+
+    <div class="board">
+
+        <div class="cell" data-index="0"></div>
+        <div class="cell" data-index="1"></div>
+        <div class="cell" data-index="2"></div>
+
+        <div class="cell" data-index="3"></div>
+        <div class="cell" data-index="4"></div>
+        <div class="cell" data-index="5"></div>
+
+        <div class="cell" data-index="6"></div>
+        <div class="cell" data-index="7"></div>
+        <div class="cell" data-index="8"></div>
+
+    </div>
+
+    <button id="restart">
+        🔄 PLAY AGAIN
+    </button>
+
+</div>
+
+<div class="popup" id="popup">
+    <div class="popup-content">
+        <h1 id="winnerText"></h1>
+        <button onclick="closePopup()">
+            PLAY AGAIN
+        </button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
